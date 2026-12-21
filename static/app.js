@@ -3,7 +3,7 @@ let lang = "en";
 let allProducts = window.STYLEHUB_PRODUCTS || [];
 let cart = [];
 const $ = id => document.getElementById(id);
-const SHEETS_WEB_APP_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const SHEETS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzTa0JtzCaHrK1ptqZjYRf_HadIxhFoMBWetcFSWwHwNIpbG4AeBKayglJJpMT1LTXKhA/exec";
 const translations = {
  all:{en:"All categories",ur:"تمام اقسام"},featured:{en:"Featured",ur:"نمایاں"},low:{en:"Price: low to high",ur:"کم قیمت پہلے"},high:{en:"Price: high to low",ur:"زیادہ قیمت پہلے"},empty:{en:"No matching products. Try another search.",ur:"کوئی مصنوعات نہیں ملیں۔ دوسری تلاش کریں۔"},welcome:{en:"Welcome to StyleHub! Ask about products, delivery, sizing or exchanges.",ur:"اسٹائل ہب میں خوش آمدید! مصنوعات، ڈیلیوری، سائز یا تبدیلی کے بارے میں پوچھیں۔"},placeholder:{en:"Search products...",ur:"مصنوعات تلاش کریں..."},message:{en:"Type your message...",ur:"اپنا پیغام لکھیں..."},ask:{en:"Ask about this item",ur:"اس پروڈکٹ کے بارے میں پوچھیں"},add:{en:"Add to cart",ur:"کارٹ میں شامل کریں"},remove:{en:"Remove",ur:"ہٹائیں"},emptyCart:{en:"Your cart is empty. Add an item from the collection.",ur:"آپ کا کارٹ خالی ہے۔ کلیکشن سے کوئی چیز شامل کریں۔"},sizes:{en:"Sizes",ur:"سائز"},colors:{en:"Colours",ur:"رنگ"}
 };
